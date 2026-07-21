@@ -1,12 +1,6 @@
 -- =====================================================================
 -- Database   : lumiere_hotel_pbd
--- Deskripsi  : Basis data original untuk Tugas Akhir Pemrograman Basis Data
---              (manajemen hotel: kamar, ruangan event, restoran, booking,
---              pembayaran, dan log aktivitas sistem)
--- Catatan    : Skema dirancang sendiri. Seluruh isi data merupakan data
---              SINTETIS yang dibuat dengan Faker (id_ID locale), BUKAN
---              hasil unduhan/scrape dari basis data publik mana pun.
--- Dibuat     : 2026-07-17 05:51
+-- Deskripsi  : Basis data untuk Tugas Akhir Pemrograman Basis Data
 -- =====================================================================
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
